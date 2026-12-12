@@ -11,14 +11,14 @@
 using namespace std;
 
 int main() {
-    int a = 0; // current number
-    int b = 1; // next number
+    int a = 0;
+    int b = 1; 
     int sum;
 
     for (int i = 1; i <= 100; i++) {
         cout << i << ": " << a << endl;
-        sum = a + b; // sum of the previous two numbers
-        a = b;       // shift one step forward
+        sum = a + b; 
+        a = b;       
         b = sum;
     }
 
